@@ -4,9 +4,9 @@
   "version": "0.1.0",
   "codeowners": [],
   "config_flow": true,
-  "documentation": "https://github.com/joeblack2k/reolink_talk",
+  "documentation": "https://github.com/Timeteo/reolink_talk",
   "dependencies": ["reolink"],
   "iot_class": "local_push",
-  "issue_tracker": "https://github.com/joeblack2k/reolink_talk/issues",
+  "issue_tracker": "https://github.com/Timeteo/reolink_talk/issues",
   "requirements": []
 }
