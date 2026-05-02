@@ -2,7 +2,7 @@
   "domain": "reolink_talk",
   "name": "Reolink Talk (Two-Way Audio)",
   "version": "0.1.0",
-  "codeowners": [],
+  "codeowners": ["@Timeteo"],
   "config_flow": true,
   "documentation": "https://github.com/Timeteo/reolink_talk",
   "dependencies": ["reolink"],
